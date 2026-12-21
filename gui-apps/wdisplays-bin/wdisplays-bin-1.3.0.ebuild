@@ -4,7 +4,7 @@ inherit desktop gnome2-utils xdg
 
 DESCRIPTION="GUI display configurator for wlroots compositors"
 HOMEPAGE="https://github.com/artizirk/wdisplays"
-SRC_URI="amd64? ( https://github.com/artizirk/wdisplays/releases/download/v${PV}/wdisplays-${PV}-x86_64-linux.tar.gz -> ${P}-amd64.tar.gz )"
+SRC_URI="amd64? ( https://github.com/artizirk/wdisplays/releases/download/${PV}/wdisplays-${PV}-x86_64-linux.tar.gz -> ${P}-amd64.tar.gz )"
 S="${WORKDIR}"
 
 LICENSE="GPL-3+"
