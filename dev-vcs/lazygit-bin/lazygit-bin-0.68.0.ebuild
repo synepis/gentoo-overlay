@@ -9,7 +9,7 @@ LICENSE="MIT"
 LICENSE+=" Apache-2.0 BSD ISC Unlicense" # vendored Go deps
 SLOT="0"
 KEYWORDS="-* amd64"
-RESTRICT="mirror"
+RESTRICT="mirror strip"
 
 RDEPEND="
 	dev-vcs/git

@@ -16,7 +16,7 @@ S="${WORKDIR}"
 LICENSE="MIT"
 SLOT="0"
 KEYWORDS="-* amd64"
-RESTRICT="mirror"
+RESTRICT="mirror strip"
 
 RDEPEND="!dev-util/ruff"
 
