@@ -16,8 +16,8 @@ RDEPEND="
 	!gui-apps/wdisplays
 	dev-libs/glib:2
 	dev-libs/wayland
-	dev-libs/cairo
-	dev-libs/pango
+	x11-libs/cairo
+	x11-libs/pango
 	media-libs/libepoxy
 	x11-libs/gtk+:3[wayland]
 "

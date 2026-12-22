@@ -13,7 +13,7 @@ SLOT="0"
 KEYWORDS="-* amd64"
 RESTRICT="mirror strip"
 
-RDEPEND="!dev-util/zls"
+RDEPEND="!dev-zig/zls"
 
 QA_PREBUILT="usr/bin/zls"
 

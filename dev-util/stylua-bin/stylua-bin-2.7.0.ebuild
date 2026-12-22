@@ -8,7 +8,7 @@ S="${WORKDIR}"
 LICENSE="MPL-2.0"
 SLOT="0"
 KEYWORDS="-* amd64"
-RESTRICT="mirror"
+RESTRICT="mirror strip"
 
 RDEPEND="!dev-util/stylua"
 BDEPEND="app-arch/unzip"
